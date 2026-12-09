@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./reset.css">
+    <link rel="stylesheet" href="./style.css">
+    <title>Homework-4</title>
+</head>
+<body>
+    <header>
+        <div class="header-background"></div>
+        <div class="header-container">
+            <!-- запитати чи лого текстом викор через <h1> чи <p> підійде -->
+            <a href="#" class="header-container__logo">JOURNEY</a>
+            <div>
+                <div class="header-container__box-icon">
+                    <a href="#">
+                        <svg class="header-container__icon icon-calendar">
+                            <use href="./image/symbol-defs.svg#icon-calendar"></use>
+                        </svg>
+                    </a>
+                    <a href="#" >
+                        <svg class="header-container__icon icon-forum">
+                            <use href="./image/symbol-defs.svg#icon-forum"></use>
+                        </svg>
+                    </a>
+                    <a href="#">
+                        <svg class="header-container__icon icon-compass">
+                            <use href="./image/symbol-defs.svg#icon-compass"></use>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <p class="header-container__text">Welcome, <a class="header-container__text-link" href="#">Log In</a> or <a class="header-container__text-link" href="#">Sign Up</a></p>
+            </div>
+        </div>
+    </header>
+    <main>
+        <form class="form" action="">
+            <div class="form__container-title">
+                <h1 class="form__text-title">Sign Up</h1>
+                <a class="form__text-link" href="#">Log In</a>
+            </div>
+            <div class="form__container-extraction">
+                <a style="text-decoration: none;" href="#">
+                    <div class="form__link-button-f">
+                        <svg class="form__icon-facebook">
+                            <use href="./image/symbol-defs.svg#icon-facebook"></use>
+                        </svg>
+                        <div class="form__psevdo-decoration-f"></div>
+                        <p class="form__link-button-text">Facebook</p>
+                    </div>
+                </a>
+                <a style="text-decoration: none;" href="#">
+                    <div class="form__link-button-g">
+                        <svg class="form__icon-google">
+                            <use href="./image/symbol-defs.svg#icon-google-plus"></use>
+                        </svg>
+                        <div class="form__psevdo-decoration-g"></div>
+                        <p class="form__link-button-text">Google</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="form__conteiner-or">
+                <div class="form__psevdo-or-1"></div>
+                <p class="form__text-or">or</p>
+                <div class="form__psevdo-or-2"></div>
+            </div>
+            
+            <div class="form__container-inputs">
+                <fieldset class="form__box-input">
+                    <label class="form__label" for="first-name">First Name</label>
+                    <input class="form__input" type="text" id="first-name" name="first-name" placeholder="First Name"  maxlength="25">
+                </fieldset>
+                <fieldset class="form__box-input">
+                    <label class="form__label" for="last-name">Last Name</label>
+                    <input class="form__input"  type="text" id="last-name" name="last-name" placeholder="Last Name"  maxlength="25">
+                </fieldset>
+                <fieldset class="form__box-input">
+                    <label class="form__label" for="email">Email</label>
+                    <input class="form__input"  type="email" id="email" name="email" placeholder="Email">
+                </fieldset>
+                <fieldset class="form__box-input">
+                    <label class="form__label" for="choose-password">Choose Password</label>
+                    <input class="form__input"  type="password" id="choose-password" name="choose-password" placeholder="Choose Password">
+                </fieldset>
+                <fieldset class="form__box-input">
+                    <label class="form__label" for="confirm-password">Confirm Password</label>
+                    <input class="form__input"  type="password" id="confirm-password" name="confirm-password" placeholder="Confirm Password">
+                </fieldset>
+            </div>
+
+            <div class="form__container-checkbox">
+                <!-- <input id="" class="form__checkbox" type="checkbox"> -->
+                <label class="form__label-check" for="form-checkbox">
+                    <input id="form-checkbox" class="form__real-checkbox" type="checkbox">
+                    <span for="form-checkbox" class="form__castom-checkbox">
+                        <svg class="form__icon-checkbox">
+                            <use href="./image/symbol-defs.svg#icon-checkmark"></use>
+                        </svg>
+                    </span>
+                    Agree our <a class="form__checkbox-link" href="#">Terms & Conditions</a>
+                </label>
+            </div>
+            <button class="form__button" type="submit">Create Account</button>
+        </form>
+    </main>
+</body>
+</html> 
